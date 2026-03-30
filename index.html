@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>水分トラッカー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>水分トラッカー</h1>
+
+    <div class="card">
+      <p class="label">今日の摂取量</p>
+      <p class="amount"><span id="total">0</span> <span>ml</span></p>
+      <p class="remaining" id="remaining">目標 2,400ml まであと 2,400ml</p>
+      <div class="progress-bg">
+        <div class="progress-fill" id="progress"></div>
+      </div>
+      <p class="progress-pct" id="pct">0%</p>
+    </div>
+
+    <div class="card">
+      <p class="label">追加する量を選ぶ</p>
+      <div class="btn-row">
+        <button class="btn" onclick="addWater(100)">100ml</button>
+        <button class="btn primary" onclick="addWater(200)">200ml</button>
+        <button class="btn" onclick="addWater(350)">350ml</button>
+        <button class="btn" onclick="addWater(500)">500ml</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="label">記録ログ</p>
+      <div class="log-list" id="log"></div>
+    </div>
+
+    <button class="reset-btn" onclick="resetToday()">今日のデータをリセット</button>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>

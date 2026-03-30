@@ -1,0 +1,145 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: sans-serif;
+      background: #f0f4f8;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    h1 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid #e8eaed;
+    }
+
+    .label {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 4px;
+    }
+
+    .amount {
+      font-size: 36px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .amount span {
+      font-size: 18px;
+      font-weight: 400;
+      color: #888;
+    }
+
+    .remaining {
+      font-size: 13px;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    .progress-bg {
+      background: #eef2f7;
+      border-radius: 99px;
+      height: 10px;
+      margin: 14px 0 6px;
+    }
+
+    .progress-fill {
+      background: #378ADD;
+      border-radius: 99px;
+      height: 10px;
+      width: 0%;
+      transition: width 0.4s ease;
+    }
+
+    .progress-pct {
+      font-size: 12px;
+      color: #888;
+      text-align: right;
+    }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      padding: 12px 0;
+      border-radius: 10px;
+      border: 1px solid #dde3eb;
+      background: #f5f7fa;
+      color: #333;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .btn:hover { background: #e8eef6; }
+    .btn:active { transform: scale(0.97); }
+
+    .btn.primary {
+      background: #E6F1FB;
+      border-color: #85B7EB;
+      color: #0C447C;
+    }
+
+    .log-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .log-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 12px;
+      background: #f5f7fa;
+      border-radius: 10px;
+      font-size: 13px;
+    }
+
+    .log-ml { color: #185FA5; font-weight: 600; }
+    .log-time { color: #999; }
+
+    .empty {
+      text-align: center;
+      color: #aaa;
+      font-size: 13px;
+      padding: 12px 0;
+    }
+
+    .reset-btn {
+      background: none;
+      border: none;
+      color: #aaa;
+      font-size: 12px;
+      cursor: pointer;
+      text-align: center;
+      width: 100%;
+      padding: 4px;
+    }
+
+    .reset-btn:hover { color: #e24b4a; }
